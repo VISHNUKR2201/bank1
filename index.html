@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STACKLY | Financial Tools Built for Rapid Growth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="logo.webp" alt="Logo" class="logo-img"></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="404.html">About Us</a></li>
+                <li><a href="404.html">Pricing</a></li>
+                <li><a href="404.html">Blog</a></li>
+                <li><a href="404.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="404.html" class="nav-link">Log in</a>
+                <a href="404.html" class="btn btn-pill btn-primary">Contact Us</a>
+                <div class="mobile-toggle" id="mobile-toggle"><i class="ph ph-list"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <div class="mobile-menu-header">
+                <a href="index.html" class="logo"><img src="logo.webp" alt="Logo" class="logo-img"></a>
+                <div class="mobile-close" id="mobile-close"><i class="ph ph-x"></i></div>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="404.html">About Us</a></li>
+                <li><a href="404.html">Pricing</a></li>
+                <li><a href="404.html">Blog</a></li>
+                <li><a href="404.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-footer">
+                <a href="404.html" class="btn btn-outline btn-pill full-width">Log in</a>
+                <a href="404.html" class="btn btn-primary btn-pill full-width">Get Started</a>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Hero Section (Slider) -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="slide active"
+                style="background-image: linear-gradient(rgba(26,48,33,0.85), rgba(26,48,33,0.85)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?fit=crop&q=80&w=1920&fm=webp');">
+                <div class="container hero-grid">
+                    <div class="hero-content reveal">
+                        <h1 class="hero-title kinetic-header">Financial Tools Built for <span class="highlight">Rapid
+                                Growth</span>
+                        </h1>
+                        <p class="hero-subtext">Automate accounting, streamline reporting, scale
+                            operations for
+                            ambitious growing companies.</p>
+                        <div class="hero-ctas">
+                            <a href="404.html" class="btn btn-white btn-pill">Get Started
+                                Now</a>
+                            <a href="404.html" class="btn btn-ghost btn-pill"><i class="ph-fill ph-play-circle"></i>
+                                Watch
+                                demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide"
+                style="background-image: linear-gradient(rgba(26,48,33,0.85), rgba(26,48,33,0.85)), url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?fit=crop&q=80&w=1920&fm=webp');">
+                <div class="container hero-grid">
+                    <div class="hero-content reveal">
+                        <h1 class="hero-title kinetic-header">Empower Your Team with <span class="highlight">Smart
+                                Cards</span></h1>
+                        <p class="hero-subtext">Issue physical and virtual cards instantly. Control
+                            spend before it
+                            happens with real-time limits.</p>
+                        <div class="hero-ctas">
+                            <a href="404.html" class="btn btn-primary btn-pill">Issue Cards</a>
+                            <a href="404.html" class="btn btn-ghost btn-pill">See How It Works</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide"
+                style="background-image: linear-gradient(rgba(26,48,33,0.85), rgba(26,48,33,0.85)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?fit=crop&q=80&w=1920&fm=webp');">
+                <div class="container hero-grid">
+                    <div class="hero-content reveal">
+                        <h1 class="hero-title kinetic-header">Banking Infrastructure for <span class="highlight">The
+                                World</span></h1>
+                        <p class="hero-subtext">Seamless cross-border payments in 30+ currencies
+                            with real-time exchange
+                            rates.</p>
+                        <div class="hero-ctas">
+                            <a href="404.html" class="btn btn-white btn-pill">Go Global</a>
+                            <a href="404.html" class="btn btn-ghost btn-pill">Contact Sales</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls container">
+            <div class="slider-dot active" data-index="0"></div>
+            <div class="slider-dot" data-index="1"></div>
+            <div class="slider-dot" data-index="2"></div>
+        </div>
+
+        <!-- Persistent UI Cards Overlay (Absolute Positioned) -->
+        <div class="container hero-visuals-container">
+            <div class="hero-visuals">
+                <!-- Monthly Outcome Card -->
+                <div class="ui-card outcome-card float-1">
+                    <span class="card-label">Monthly Outcome</span>
+                    <h3 class="card-value counter" data-target="6200.42">$0.00</h3>
+                    <div class="mini-graph">
+                        <div class="graph-bar" style="height: 40%"></div>
+                        <div class="graph-bar" style="height: 70%"></div>
+                        <div class="graph-bar" style="height: 50%"></div>
+                        <div class="graph-bar" style="height: 90%"></div>
+                        <div class="graph-bar" style="height: 65%"></div>
+                    </div>
+                </div>
+                <!-- Income Sources Card -->
+                <div class="ui-card income-card float-2">
+                    <span class="card-label">Income Sources</span>
+                    <h3 class="card-value counter" data-target="16323">$0</h3>
+                    <p style="font-size: 0.75rem; color: #10B981;"><i class="ph-fill ph-trend-up"></i> +24% from last
+                        month</p>
+                </div>
+                <!-- Profile Card -->
+                <div class="ui-card profile-card">
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/100?img=33" alt="User">
+                        <div>
+                            <strong style="display: block; font-size: 0.9rem;">Alex Kumar</strong>
+                            <span style="font-size: 0.75rem; color: #6B7280;">Administrator</span>
+                        </div>
+                        <i class="ph ph-caret-down" style="margin-left: auto;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <p>Trusted by 17,000+ founders & business owners</p>
+            <div class="marquee">
+                <div class="marquee-track">
+                    <span>FLASH</span>
+                    <span>BASEL</span>
+                    <span>PRODUCT</span>
+                    <span>PROLINE</span>
+                    <span>TRACE</span>
+                    <span>HITECH</span>
+                    <!-- Duplicate for loop -->
+                    <span>FLASH</span>
+                    <span>BASEL</span>
+                    <span>PRODUCT</span>
+                    <span>PROLINE</span>
+                    <span>TRACE</span>
+                    <span>HITECH</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinity Value Ticker -->
+    <div class="value-ticker">
+        <div class="ticker-track">
+            <span><i class="ph ph-star-four"></i> Instant Account</span>
+            <span><i class="ph ph-star-four"></i> Banking App</span>
+            <span><i class="ph ph-star-four"></i> Global ATM</span>
+            <span><i class="ph ph-star-four"></i> 24/7 Support</span>
+            <span><i class="ph ph-star-four"></i> No Hidden Fees</span>
+            <span><i class="ph ph-star-four"></i> Virtual Card</span>
+            <!-- Duplicate for infinite effect -->
+            <span><i class="ph ph-star-four"></i> Instant Account</span>
+            <span><i class="ph ph-star-four"></i> Banking App</span>
+            <span><i class="ph ph-star-four"></i> Global ATM</span>
+            <span><i class="ph ph-star-four"></i> 24/7 Support</span>
+            <span><i class="ph ph-star-four"></i> No Hidden Fees</span>
+            <span><i class="ph ph-star-four"></i> Virtual Card</span>
+        </div>
+    </div>
+
+    <!-- Goals & CTA Section -->
+    <section id="about" class="goals-cta-section">
+        <div class="container">
+            <!-- Section 1: Top CTA Banner -->
+            <div class="cta-banner goals-fade-in">
+                <div class="cta-separator"></div>
+                <h2 class="cta-headline">
+                    Ready to make the leap<span class="red-accent">?</span> Let us help you<span
+                        class="red-accent">.</span>
+                </h2>
+            </div>
+
+            <!-- Section 2: What is your next goal? -->
+            <div class="goals-section">
+                <div class="goals-header goals-slide-up">
+                    <h2 class="goals-title">
+                        What is your next goal<span class="red-accent">?</span>
+                    </h2>
+                    <p class="goals-subtext">
+                        We know how hard is it to start something new, that's why we have the perfect plan for you.
+                    </p>
+                </div>
+
+                <!-- 3-Column Card Grid -->
+                <div class="goals-grid">
+                    <!-- Card 1: Students -->
+                    <div class="goal-card goals-card-reveal">
+                        <div class="goal-card-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=800&fit=crop&q=80&fm=webp');">
+                        </div>
+                        <div class="goal-card-content">
+                            <h3>Open an account & build your credit score</h3>
+                            <a href="404.html" class="goal-link">Learn more →</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Business Owners -->
+                    <div class="goal-card goals-card-reveal">
+                        <div class="goal-card-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&h=800&fit=crop&q=80&fm=webp');">
+                            <span class="goal-badge">Local business owners</span>
+                        </div>
+                        <div class="goal-card-content">
+                            <h3>Get a flexible loan to start your business</h3>
+                            <a href="404.html" class="goal-link">Learn more →</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Entrepreneurs -->
+                    <div class="goal-card goals-card-reveal">
+                        <div class="goal-card-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=800&fit=crop&q=80&fm=webp');">
+                            <span class="goal-badge">Entrepreneurs</span>
+                        </div>
+                        <div class="goal-card-content">
+                            <h3>Obtain a credit to grow your company</h3>
+                            <a href="404.html" class="goal-link">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Action Button -->
+                <div class="goals-action">
+                    <a href="404.html" class="btn-open-account">Open account</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Why Choose Us Section -->
+        <div class="why-choose-us-section">
+            <div class="why-choose-container">
+                <!-- Left Column: Image -->
+                <div class="why-choose-image-col why-fade-in">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&h=1000&fit=crop&q=80&fm=webp"
+                        alt="Woman with credit card" class="why-choose-main-img">
+                </div>
+
+                <!-- Right Column: Content -->
+                <div class="why-choose-content-col">
+                    <div class="why-tag why-slide-up">Our Features</div>
+
+                    <h2 class="why-headline why-slide-up">
+                        The Reliable, Cheap & Fastest Way To Send Money Abroad
+                    </h2>
+
+                    <p class="why-subtext why-slide-up">
+                        Send money internationally with competitive exchange rates and minimal fees. Our platform
+                        ensures your transfers are processed quickly and securely, reaching your loved ones when they
+                        need it most.
+                    </p>
+
+                    <!-- Feature Grid -->
+                    <div class="why-feature-grid">
+                        <!-- Feature Block 1 -->
+                        <div class="why-feature-block why-slide-up">
+                            <div class="why-feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2DA688"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="why-feature-title">Faster And Cheaper</h3>
+                            <ul class="why-feature-list">
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#2DA688">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" fill="none"></path>
+                                    </svg>
+                                    <span>Transfers completed in minutes, not days.</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#2DA688">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" fill="none"></path>
+                                    </svg>
+                                    <span>Low fees with transparent pricing always.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Feature Block 2 -->
+                        <div class="why-feature-block why-slide-up">
+                            <div class="why-feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2DA688"
+                                    stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="why-feature-title">Trusted & Secure</h3>
+                            <ul class="why-feature-list">
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#2DA688">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" fill="none"></path>
+                                    </svg>
+                                    <span>Bank-level encryption protects your data.</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#2DA688">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" fill="none"></path>
+                                    </svg>
+                                    <span>Licensed and regulated financial institution.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Smart Cards Section -->
+    <section class="smart-cards">
+        <div class="container card-section-grid">
+            <div class="card-content reveal">
+                <h2 class="kinetic-header">One Card to Rule Them All</h2>
+                <p>Issue unlimited physical and virtual cards for your team. Set limits, freeze
+                    instantly, and earn 1%
+                    cashback on all spend.</p>
+                <ul class="card-features">
+                    <li><i class="ph-fill ph-check-circle"></i> Premium Metal Construction</li>
+                    <li><i class="ph-fill ph-check-circle"></i> No Foreign Transaction Fees</li>
+                    <li><i class="ph-fill ph-check-circle"></i> Instant Virtual Issuance</li>
+                </ul>
+                <a href="404.html" class="btn btn-primary btn-pill">Order Your Card</a>
+            </div>
+            <div class="card-visual reveal">
+                <div class="card-3d-container">
+                    <div class="stackly-card">
+                        <div class="card-chip"></div>
+                        <div class="card-logo">STACKLY</div>
+                        <div class="card-number">**** **** **** 4242</div>
+                        <div class="card-holder">ALEX KUMAR</div>
+                        <div class="card-visa">VISA</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Section -->
+    <section class="mobile-app">
+        <div class="container app-section-grid">
+            <div class="app-visual reveal-left">
+                <div class="phone-mockup">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="app-top-bar">
+                            <i class="ph ph-list"></i>
+                            <span>Dashboard</span>
+                            <i class="ph ph-bell"></i>
+                        </div>
+                        <div class="app-balance">
+                            <span>Total Balance</span>
+                            <h3>$124,500.00</h3>
+                        </div>
+                        <div class="app-actions">
+                            <div class="action-btn"><i class="ph ph-paper-plane-tilt"></i><span>Send</span></div>
+                            <div class="action-btn"><i class="ph ph-plus"></i><span>Add</span></div>
+                            <div class="action-btn"><i class="ph ph-dots-three"></i><span>More</span></div>
+                        </div>
+                        <div class="app-transactions">
+                            <div class="trans-item">
+                                <div class="trans-icon"><i class="ph-fill ph-spotify-logo"></i>
+                                </div>
+                                <div class="trans-info">
+                                    <strong>Spotify Premium</strong>
+                                    <span>Subscription</span>
+                                </div>
+                                <div class="trans-amount">-$12.99</div>
+                            </div>
+                            <div class="trans-item">
+                                <div class="trans-icon" style="background:#0F172A;"><i
+                                        class="ph-fill ph-apple-logo"></i></div>
+                                <div class="trans-info">
+                                    <strong>Apple Store</strong>
+                                    <span>Hardware</span>
+                                </div>
+                                <div class="trans-amount">-$1,299.00</div>
+                            </div>
+                            <div class="trans-item">
+                                <div class="trans-icon" style="background:#2563EB;"><i
+                                        class="ph-fill ph-stripe-logo"></i></div>
+                                <div class="trans-info">
+                                    <strong>Stripe Inc.</strong>
+                                    <span>Payout</span>
+                                </div>
+                                <div class="trans-amount positive">+$8,500.00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="app-content reveal-right">
+                <h2 class="kinetic-header">Your Bank in Your Pocket</h2>
+                <p>Manage your entire financial operation from anywhere in the world. Real-time
+                    notifications keep you
+                    in the loop instantly.</p>
+                <div class="app-stats">
+                    <div class="stat">
+                        <strong>4.9/5</strong>
+                        <span>App Store</span>
+                    </div>
+                    <div class="stat">
+                        <strong>1M+</strong>
+                        <span>Downloads</span>
+                    </div>
+                </div>
+                <a href="404.html" class="btn btn-outline btn-pill"
+                    style="color:var(--text-dark); border-color:#E5E7EB;">Download iOS App</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PayOne Features Section -->
+    <section class="payone-features">
+        <div class="container payone-container">
+            <div class="payone-grid">
+                <!-- Left Column -->
+                <div class="payone-left">
+                    <div class="payone-tagline">
+                        <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <span>Our Features</span>
+                    </div>
+
+                    <h2 class="payone-heading kinetic-header">PayOne Features</h2>
+
+                    <div class="payone-feature-list">
+                        <!-- Feature 1 -->
+                        <div class="payone-feature-item reveal">
+                            <div class="payone-icon-container">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000"
+                                    stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                    <path d="M2 12h4"></path>
+                                    <path d="M18 12h4"></path>
+                                </svg>
+                            </div>
+                            <div class="payone-feature-content">
+                                <h3>Fair & Honest Transactions</h3>
+                                <p>Send and receive payments worldwide with ease, speed, and top-tier security.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="payone-feature-item reveal">
+                            <div class="payone-icon-container">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000"
+                                    stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="payone-feature-content">
+                                <h3>Robust Data Protection</h3>
+                                <p>Send and receive payments worldwide with ease, speed, and top-tier security.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="payone-feature-item reveal">
+                            <div class="payone-icon-container">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="payone-feature-content">
+                                <h3>Global Money Transfers</h3>
+                                <p>Send and receive payments worldwide with ease, speed, and top-tier security.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="payone-right reveal-right">
+                    <p class="payone-top-text">
+                        Reliable, secure, fast, global, convenient,<br>
+                        trusted, seamless, innovative.
+                    </p>
+
+                    <div class="payone-image-composition">
+                        <div class="payone-background-shape">
+                            <div class="payone-decorative-circle-1"></div>
+                            <div class="payone-decorative-circle-2"></div>
+                        </div>
+
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&q=80&fm=webp"
+                            alt="Woman holding credit card" class="payone-main-image">
+
+                        <!-- Floating Card 1 - Success Rate -->
+                        <div class="payone-floating-card payone-card-1">
+                            <div class="payone-card-number" id="payoneSuccessRate">0%</div>
+                            <div class="payone-card-label">Success rate</div>
+                        </div>
+
+                        <!-- Floating Card 2 - Banking Cards -->
+                        <div class="payone-floating-card payone-card-2">
+                            <div class="payone-card-number" id="payoneBankingCards">0</div>
+                            <div class="payone-card-label">Banking Card available</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <!-- Growth Section (Redesigned Comparison) -->
+    <section class="growth-section">
+        <div class="container growth-grid">
+            <div class="growth-content reveal">
+                <span class="badge badge-lime">Scale Up</span>
+                <h2 class="kinetic-header">Helping your business grow to the next level.</h2>
+                <p>Stop wrestling with clunky legacy spreadsheets. STACKLY automates your entire
+                    financial stack so you
+                    can focus on strategy.</p>
+                <div class="growth-ctas">
+                    <a href="404.html" class="btn btn-primary btn-pill">Open Account</a>
+                    <a href="404.html" class="btn btn-outline btn-pill"
+                        style="border-color: #E5E7EB; color: #1F2937;">Get in Touch</a>
+                </div>
+            </div>
+            <div class="growth-visual reveal-right">
+                <div class="visual-bg"></div>
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?fit=crop&q=80&w=800&fm=webp"
+                    alt="Professional Growth">
+                <!-- Floating Badge -->
+                <div class="growth-badge">
+                    <i class="ph-fill ph-trend-up"></i>
+                    <span>+127% Growth</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-new" id="testimonials">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="testimonials-header">
+                <p class="testimonials-subtitle">+ Hear from Customer</p>
+                <h2 class="testimonials-title">Hear What Others Say About Partnering With Us</h2>
+            </div>
+
+            <!-- Swiper Slider -->
+            <div class="swiper testimonials-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-left">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&q=80&fm=webp"
+                                    alt="Joan Cooper" class="client-image">
+                                <div class="star-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                            <div class="testimonial-right">
+                                <p class="testimonial-text">I cannot say enough good things about the team at Softeck.
+                                    They took our vision and turned it into a stunning website.</p>
+                                <h4 class="client-name">Joan Cooper</h4>
+                                <p class="client-title">Clients of Company</p>
+                            </div>
+                            <div class="quote-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M10 8C10 8 8 10 8 13C8 16 10 18 10 18M16 8C16 8 14 10 14 13C14 16 16 18 16 18"
+                                        stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-left">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&q=80&fm=webp"
+                                    alt="David Smith" class="client-image">
+                                <div class="star-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                            <div class="testimonial-right">
+                                <p class="testimonial-text">Working with this team has been an absolute pleasure. Their
+                                    attention to detail and commitment to excellence is unmatched.</p>
+                                <h4 class="client-name">David Smith</h4>
+                                <p class="client-title">Designer</p>
+                            </div>
+                            <div class="quote-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M10 8C10 8 8 10 8 13C8 16 10 18 10 18M16 8C16 8 14 10 14 13C14 16 16 18 16 18"
+                                        stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-left">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&q=80&fm=webp"
+                                    alt="Tina Brown" class="client-image">
+                                <div class="star-rating">
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                    <i class="ph-fill ph-star"></i>
+                                </div>
+                            </div>
+                            <div class="testimonial-right">
+                                <p class="testimonial-text">The professionalism and expertise displayed throughout our
+                                    project exceeded all expectations. Highly recommended!</p>
+                                <h4 class="client-name">Tina Brown</h4>
+                                <p class="client-title">Designer</p>
+                            </div>
+                            <div class="quote-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M10 8C10 8 8 10 8 13C8 16 10 18 10 18M16 8C16 8 14 10 14 13C14 16 16 18 16 18"
+                                        stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board Members Section -->
+    <section class="board-members">
+        <div class="container section-header align-center reveal">
+            <h2 class="kinetic-header">Meet Our Board</h2>
+            <p>The visionaries guiding STACKLY's global strategy.</p>
+        </div>
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <!-- Member 1 -->
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?fit=crop&q=80&w=400&fm=webp"
+                        alt="Sarah Jenkins">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Sarah Jenkins</h3>
+                        <p class="role">CEO & Founder</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Sarah Jenkins</h3>
+                        <p class="role">CEO & Founder</p>
+                        <p class="bio">"Building the financial operating system for the next
+                            generation of internet
+                            companies."</p>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?fit=crop&q=80&w=400&fm=webp"
+                        alt="David Chen">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">David Chen</h3>
+                        <p class="role">CTO</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">David Chen</h3>
+                        <p class="role">CTO</p>
+                        <p class="bio">Ex-Google architect focusing on scalable, secure, and
+                            distributed banking
+                            ledgers.</p>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?fit=crop&q=80&w=400&fm=webp"
+                        alt="Elena Rodriguez">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Elena Rodriguez</h3>
+                        <p class="role">CFO</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Elena Rodriguez</h3>
+                        <p class="role">CFO</p>
+                        <p class="bio">Strategic financial planning expert ensuring STACKLY's
+                            rigorous compliance and
+                            stability.</p>
+                    </div>
+                </div>
+                <!-- Member 4 -->
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fit=crop&q=80&w=400&fm=webp"
+                        alt="Michael Ross">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Michael Ross</h3>
+                        <p class="role">COO</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Michael Ross</h3>
+                        <p class="role">COO</p>
+                        <p class="bio">Operations efficiency guru dedicated to streamlining our
+                            global infrastructure.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Member 6 -->
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?fit=crop&q=80&w=400&fm=webp"
+                        alt="James Wilson">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">James Wilson</h3>
+                        <p class="role">VP or Growth</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">James Wilson</h3>
+                        <p class="role">VP of Growth</p>
+                        <p class="bio">Connecting ambitious startups with the financial tools they
+                            need to succeed.</p>
+                    </div>
+                </div>
+
+                <!-- DUPLICATE SET FOR INFINITE SCROLL -->
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?fit=crop&q=80&w=400&fm=webp"
+                        alt="Sarah Jenkins">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Sarah Jenkins</h3>
+                        <p class="role">CEO & Founder</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Sarah Jenkins</h3>
+                        <p class="role">CEO & Founder</p>
+                        <p class="bio">"Building the financial operating system for the next
+                            generation of internet
+                            companies."</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?fit=crop&q=80&w=400&fm=webp"
+                        alt="David Chen">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">David Chen</h3>
+                        <p class="role">CTO</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">David Chen</h3>
+                        <p class="role">CTO</p>
+                        <p class="bio">Ex-Google architect focusing on scalable, secure, and
+                            distributed banking
+                            ledgers.</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?fit=crop&q=80&w=400&fm=webp"
+                        alt="Elena Rodriguez">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Elena Rodriguez</h3>
+                        <p class="role">CFO</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Elena Rodriguez</h3>
+                        <p class="role">CFO</p>
+                        <p class="bio">Strategic financial planning expert ensuring STACKLY's
+                            rigorous compliance and
+                            stability.</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fit=crop&q=80&w=400&fm=webp"
+                        alt="Michael Ross">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Michael Ross</h3>
+                        <p class="role">COO</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Michael Ross</h3>
+                        <p class="role">COO</p>
+                        <p class="bio">Operations efficiency guru dedicated to streamlining our
+                            global infrastructure.
+                        </p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1598550832456-acbe8b612749?fit=crop&q=80&w=400&fm=webp"
+                        alt="Priya Patel">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">Priya Patel</h3>
+                        <p class="role">Head of Product</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">Priya Patel</h3>
+                        <p class="role">Head of Product</p>
+                        <p class="bio">User-centric design advocate transforming complex finance
+                            into simple
+                            experiences.</p>
+                    </div>
+                </div>
+                <div class="member-card">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?fit=crop&q=80&w=400&fm=webp"
+                        alt="James Wilson">
+                    <div class="member-info">
+                        <h3 class="kinetic-header">James Wilson</h3>
+                        <p class="role">VP or Growth</p>
+                    </div>
+                    <div class="member-overlay">
+                        <h3 class="kinetic-header">James Wilson</h3>
+                        <p class="role">VP of Growth</p>
+                        <p class="bio">Connecting ambitious startups with the financial tools they
+                            need to succeed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header align-center">
+                <h2 class="reveal kinetic-header">Simple, Transparent Pricing</h2>
+                <p class="reveal">No hidden fees. Cancel anytime.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card reveal">
+                    <div class="plan-name">Starter</div>
+                    <div class="plan-price">$29<span>/mo</span></div>
+                    <p class="plan-desc">Perfect for small businesses just getting started.</p>
+                    <ul class="plan-features">
+                        <li><i class="ph-fill ph-check-circle"></i> 5 Team Members</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Basic Reporting</li>
+                        <li><i class="ph-fill ph-check-circle"></i> 100 Transactions/mo</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Email Support</li>
+                    </ul>
+                    <a href="404.html" class="btn btn-white btn-pill full-width">Get Starter</a>
+                </div>
+                <div class="pricing-card featured reveal">
+                    <div class="popular-tag">Most Popular</div>
+                    <div class="plan-name">Growth</div>
+                    <div class="plan-price">$99<span>/mo</span></div>
+                    <p class="plan-desc">For growing companies scaling their operations.</p>
+                    <ul class="plan-features">
+                        <li><i class="ph-fill ph-check-circle"></i> Unlimited Team Members</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Advanced Analytics</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Unlimited Transactions</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Priority 24/7 Support</li>
+                    </ul>
+                    <a href="404.html" class="btn btn-primary btn-pill full-width">Get Growth</a>
+                </div>
+                <div class="pricing-card reveal">
+                    <div class="plan-name">Enterprise</div>
+                    <div class="plan-price">Custom</div>
+                    <p class="plan-desc">Tailored solutions for large organizations.</p>
+                    <ul class="plan-features">
+                        <li><i class="ph-fill ph-check-circle"></i> Dedicated Account Manager
+                        </li>
+                        <li><i class="ph-fill ph-check-circle"></i> Custom API Integrations</li>
+                        <li><i class="ph-fill ph-check-circle"></i> SSO & Advanced Security</li>
+                        <li><i class="ph-fill ph-check-circle"></i> SLA Guarantee</li>
+                    </ul>
+                    <a href="404.html" class="btn btn-white btn-pill full-width">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simplified Banking Hero Section -->
+    <section id="blog" class="simplified-hero">
+        <div class="container">
+            <div class="simplified-hero-content">
+                <!-- Left Floating Cards -->
+                <div class="floating-cards-left">
+                    <!-- Chart Widget -->
+                    <div class="dashboard-card chart-card">
+                        <div class="chart-header">
+                            <span class="chart-percentage">+12.6%</span>
+                            <span class="chart-label">Growth</span>
+                        </div>
+                        <div class="mini-chart">
+                            <div class="chart-bar" style="height: 40%;"></div>
+                            <div class="chart-bar" style="height: 65%;"></div>
+                            <div class="chart-bar" style="height: 80%;"></div>
+                            <div class="chart-bar" style="height: 55%;"></div>
+                            <div class="chart-bar" style="height: 90%;"></div>
+                            <div class="chart-bar" style="height: 100%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Top Countries Widget -->
+                    <div class="dashboard-card countries-card">
+                        <h4 class="card-title">Top Countries</h4>
+                        <div class="country-list">
+                            <div class="country-item">
+                                <span class="country-flag">🇺🇸</span>
+                                <span class="country-name">United States</span>
+                                <span class="country-percent">45%</span>
+                            </div>
+                            <div class="country-item">
+                                <span class="country-flag">🇬🇧</span>
+                                <span class="country-name">United Kingdom</span>
+                                <span class="country-percent">28%</span>
+                            </div>
+                            <div class="country-item">
+                                <span class="country-flag">🇨🇦</span>
+                                <span class="country-name">Canada</span>
+                                <span class="country-percent">18%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Content -->
+                <div class="hero-center">
+                    <h1 class="hero-headline">
+                        Simplified <span class="lime-text">banking</span> for anyone on the go.
+                    </h1>
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=800&fit=crop&q=80&fm=webp"
+                            alt="Woman with smartphone" class="hero-main-image">
+                    </div>
+                </div>
+
+                <!-- Right Floating Cards -->
+                <div class="floating-cards-right">
+                    <!-- Pending Payments Widget -->
+                    <div class="dashboard-card payments-card">
+                        <h4 class="card-title">Pending Payments</h4>
+                        <div class="payment-list">
+                            <div class="payment-item">
+                                <div class="payment-logo laravel-logo">L</div>
+                                <div class="payment-info">
+                                    <span class="payment-name">Laravel</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="payment-item">
+                                <div class="payment-logo figma-logo">F</div>
+                                <div class="payment-info">
+                                    <span class="payment-name">Figma</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 60%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="payment-item">
+                                <div class="payment-logo vue-logo">V</div>
+                                <div class="payment-info">
+                                    <span class="payment-name">VueJS</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 85%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="payment-item">
+                                <div class="payment-logo react-logo">R</div>
+                                <div class="payment-info">
+                                    <span class="payment-name">React</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 50%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Status Widget -->
+                    <div class="dashboard-card earnings-card">
+                        <h4 class="card-title">Payment Status</h4>
+                        <div class="earnings-amount">$4,3742</div>
+                        <div class="earnings-label">Your Earnings</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-content reveal">
+                <h2 class="kinetic-header">Ready to streamline your financial operations?</h2>
+                <p>Join thousands of companies using STACKLY to power their growth.</p>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="ph-fill ph-envelope-simple"></i>
+                        <span>hello@stackly.finance</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="ph-fill ph-map-pin"></i>
+                        <span>123 Innovation Dr, San Francisco, CA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper reveal">
+                <form class="contact-form" action="404.html" method="get">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Work Email</label>
+                        <input type="email" placeholder="john@company.com" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="4" placeholder="Tell us about your needs..." name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-pill full-width">Send
+                        Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="logo.webp" alt="Logo" class="logo-img"></a>
+                <p>Modern financial infrastructure for the world's most ambitious companies.</p>
+                <div style="display: flex; gap: 1rem; margin-top: 2rem; font-size: 1.5rem;">
+                    <a href="404.html"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="404.html"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="404.html"><i class="ph ph-twitter-logo"></i></a>
+                    <a href="404.html"><i class="ph ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Landings</h4>
+                <ul>
+                    <li><a href="404.html">SaaS</a></li>
+                    <li><a href="404.html">Finance</a></li>
+                    <li><a href="404.html">Growth</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Pages</h4>
+                <ul>
+                    <li><a href="404.html">About</a></li>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Newsletter</h4>
+                <p style="color: #6B7280; font-size: 0.9rem;">Sign up to get the latest insights.
+                </p>
+                <form class="newsletter-form" action="404.html" method="get">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- GSAP for Kinetic Vision -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        const testimonialsSwiper = new Swiper('.testimonials-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 30,
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>
